@@ -11,6 +11,7 @@ public class Practice5 {
         } else {
             return "Not eligible to vote";
         }
+        // return  age > 18 ? "Eligible to vote" : "Not eligible to vote";
     }
 
     public static void main(String[] args) {
